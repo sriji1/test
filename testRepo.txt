@@ -5,9 +5,11 @@ steps 1- open any folder in a vs code, inside that folder create different files
 in that terminal open git bash, in git bash type touch index.html, style.css, script.js. In this way you can create many files using touch command.
 type ctrl+l to clear the terminal
 
+to see all git related commands type git --help in terminal
+
 Creating Git Repository:
 1.in terminal type git init(this will create a git repository)
-2. if I type git add index.html, only index.html file will go to the staged area. type git add . to add all untracked files to the staged area
+2. if I type git add index.html, only index.html file will go to the staged area. type git add . to add all untracked files to the staged area. To remove all the changes from the unstagged modified files type git restore file name.
 3. to see the status of the files in git type git status. if i want to see the status of the files in short type git status -s
 4. to commit all the changes you have to configure your name and email so that git can know who is commiting the code changes, for that
    in that repository folder type 
@@ -18,5 +20,10 @@ Creating Git Repository:
    git config --global user.email "your email address"
 5. to commit all the changes with commit message type 
    git commit -m "first commit"
-6. to publish this branch to github type
+6. you can view your commit history type
+   git log 
+   after typing git log type q to return to the normal terminal.
+6. to return to any previous version of the code type
+  git checkout commit code (to see the commit code of that particular commit type git log)
+  to return to the current version of the code type git checkout your branch name
       
