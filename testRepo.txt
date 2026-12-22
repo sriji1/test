@@ -1,1 +1,22 @@
 this is dummy test
+Git & Github Demo tutorial(Procoderr)(using command in git bash)
+
+steps 1- open any folder in a vs code, inside that folder create different files using commands. now open vs code terminal(ctrl+shift+`)
+in that terminal open git bash, in git bash type touch index.html, style.css, script.js. In this way you can create many files using touch command.
+type ctrl+l to clear the terminal
+
+Creating Git Repository:
+1.in terminal type git init(this will create a git repository)
+2. if I type git add index.html, only index.html file will go to the staged area. type git add . to add all untracked files to the staged area
+3. to see the status of the files in git type git status. if i want to see the status of the files in short type git status -s
+4. to commit all the changes you have to configure your name and email so that git can know who is commiting the code changes, for that
+   in that repository folder type 
+   git config user.name "your name"
+   git config user.email "your email address"
+   to globally set your name for all repositories type
+   git config --global user.name "your name"
+   git config --global user.email "your email address"
+5. to commit all the changes with commit message type 
+   git commit -m "first commit"
+6. to publish this branch to github type
+      
