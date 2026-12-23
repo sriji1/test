@@ -32,9 +32,10 @@ Creating Git Repository:
     git branch (command to see list, create and delete branch)
     git branch stagging (a new branch stagging is created from main branch)
     to go to that branch type git checkout stagging
-    to delete a branch type git branch --delete stagging (before deletion you have to move to another branch)
+    to delete a branch type git branch --delete stagging (before deletion you have to move to another branch and if anything commited in that branch it should be merged with main before deletion. although if you still want to delete type git branch -D stagging, it will delete without merging)
 
     to see all branches activity we have to type git log --all,
     type git log --all --oneline (to see all branches activity in one line/ short)
     type git log --all --oneline --graph (to see all activity in graph)     
-  2.   
+  2. if I am in the main branch and to merge the code type git merge stagging (in this way whatever code changes we have done in stagging will be merged with main branch)
+     if I am in stagging and type git merge main whatever code changes done in the main branch will be merged with stagging
