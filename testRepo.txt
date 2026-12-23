@@ -36,6 +36,9 @@ Creating Git Repository:
 
     to see all branches activity we have to type git log --all,
     type git log --all --oneline (to see all branches activity in one line/ short)
-    type git log --all --oneline --graph (to see all activity in graph)     
+    type git log --all --oneline --graph (to see all activity in graph)
+
   2. if I am in the main branch and to merge the code type git merge stagging (in this way whatever code changes we have done in stagging will be merged with main branch)
-     if I am in stagging and type git merge main whatever code changes done in the main branch will be merged with stagging 
+     if I am in stagging and type git merge main whatever code changes done in the main branch will be merged with stagging.
+  
+  3. 
