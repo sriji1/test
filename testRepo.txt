@@ -26,7 +26,9 @@ Creating Git Repository:
 6. to return to any previous version of the code type
   git checkout commit code (to see the commit code of that particular commit type git log)
   to return to the current version of the code type git checkout your branch name
- 7. to push the entire code to github we have to publish the branch. But before that we have to create a branch type
+  
+  Branch Creation and activity in git:
+ 1. to push the entire code to github we have to publish the branch. But before that we have to create a branch type
     git branch (command to see list, create and delete branch)
     git branch stagging (a new branch stagging is created from main branch)
     to go to that branch type git checkout stagging
@@ -34,3 +36,4 @@ Creating Git Repository:
     to see all branches activity we have to type git log --all,
     type git log --all --oneline (to see all branches activity in one line/ short)
     type git log --all --oneline --graph (to see all activity in graph)     
+  2.   
